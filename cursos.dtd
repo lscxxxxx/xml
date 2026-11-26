@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT cursos (curso+)>
+<!ELEMENT curso (nome, coordenador, disciplinas)>
+<!ATTLIST curso id ID #REQUIRED>
+<!ELEMENT nome (#PCDATA)>
+<!ELEMENT coordenador (nome, email)>
+<!ATTLIST coordenador matricula CDATA #REQUIRED>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT disciplinas (disciplina+)>
+<!ELEMENT disciplina (nome, carga_horaria)>
+<!ATTLIST disciplina codigo CDATA #REQUIRED>
+<!ELEMENT carga_horaria (#PCDATA)>
